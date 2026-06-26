@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/cube-16-solid.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Headers & Metadata -->
+    <title>AetherFlow | Next-Gen AI Data Automation & Analytics Platform</title>
+    <meta name="description" content="AetherFlow is a premium, high-converting AI-driven data automation platform that automates ETL, processes data pipelines, and generates actionable analytics with zero latency." />
+    <link rel="canonical" href="https://24ecc.github.io/nextgen-ai-platform/" />
+    
+    <!-- Open Graph (OG) Tags -->
+    <meta property="og:title" content="AetherFlow | Next-Gen AI Data Automation Platform" />
+    <meta property="og:description" content="Automate enterprise data pipelines, ETL workflows, and real-time syncing using AetherFlow's state-of-the-art AI-driven data fabric." />
+    <meta property="og:image" content="https://24ecc.github.io/nextgen-ai-platform/assets/cube-16-solid.svg" />
+    <meta property="og:url" content="https://24ecc.github.io/nextgen-ai-platform/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AetherFlow" />
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AetherFlow | Next-Gen AI Data Automation Platform" />
+    <meta name="twitter:description" content="Automate enterprise data pipelines, ETL workflows, and real-time syncing using AetherFlow's state-of-the-art AI-driven data fabric." />
+    <meta name="twitter:image" content="https://24ecc.github.io/nextgen-ai-platform/assets/cube-16-solid.svg" />
+
+    <!-- Google Fonts Preconnect and Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Initial Loading Screen (Orchestration Target: <500ms) -->
+    <div id="initial-loader" class="loader-overlay">
+      <div class="loader-content">
+        <div class="loader-spinner"></div>
+        <span class="loader-text">AETHERFLOW_INIT</span>
+      </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <header class="app-header">
+      <div class="header-container">
+        <a href="#" class="logo-link" id="nav-logo">
+          <img src="assets/cube-16-solid.svg" alt="AetherFlow Logo" class="logo-icon" />
+          <span class="logo-text">AetherFlow</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <ul>
+            <li><a href="#features-section" class="nav-link" id="nav-features-link">Features</a></li>
+            <li><a href="#pricing-section" class="nav-link" id="nav-pricing-link">Pricing</a></li>
+            <li><a href="#testimonials-section" class="nav-link" id="nav-testimonials-link">Clients</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <a href="#pricing-section" class="btn btn-secondary btn-nav-cta" id="nav-cta-button">Deploy Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="hero-section">
+        <div class="glow-effect top-glow"></div>
+        <div class="section-container">
+          <div class="hero-tag-container">
+            <span class="hero-tag"><img src="assets/arrow-trending-up.svg" alt="" class="tag-icon" /> Phase 1 Live Speedrun</span>
+          </div>
+          <h1 class="hero-title">
+            The AI-driven data fabric <br/>
+            <span class="gradient-text">orchestrated for speed.</span>
+          </h1>
+          <p class="hero-subtitle">
+            AetherFlow continuously ingests, cleans, structures, and routes your enterprise data pipelines with zero latency and absolute state persistence.
+          </p>
+          <div class="hero-ctas">
+            <a href="#pricing-section" class="btn btn-primary" id="hero-primary-cta">
+              Get Started <img src="assets/chevron-right.svg" alt="" class="btn-icon" />
+            </a>
+            <a href="#features-section" class="btn btn-tertiary" id="hero-secondary-cta">
+              Explore Tech Stack <img src="assets/cog-8-tooth.svg" alt="" class="btn-icon btn-icon-rotate" />
+            </a>
+          </div>
+          
+          <!-- Stats Grid -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-value" id="stat-value-accuracy">99.9%</span>
+              <span class="stat-label">Automation Accuracy</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" id="stat-value-latency">10x</span>
+              <span class="stat-label">Faster ETL Processing</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" id="stat-value-throughput">1.2B+</span>
+              <span class="stat-label">Daily Transacted Rows</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bento-to-Accordion Wrapper Section -->
+      <section class="features-section" id="features-section">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Fully Integrated Automation</h2>
+            <p class="section-subtitle">A bento-styled control center for your entire enterprise data operations.</p>
+          </div>
+
+          <!-- Desktop View: Bento Grid -->
+          <div class="bento-grid-wrapper" id="desktop-bento-grid">
+            <!-- Large Card 1 -->
+            <div class="bento-card bento-large active" id="bento-0" data-index="0">
+              <div class="bento-icon-wrapper">
+                <img src="assets/link-solid.svg" alt="Autonomous Ingestion Icon" class="bento-icon" />
+              </div>
+              <div class="bento-content">
+                <h3 class="bento-card-title">Autonomous Ingestion</h3>
+                <p class="bento-card-text">Connect to over 100+ native sources. AetherFlow automatically parses, transforms, and loads your data dynamically with zero manual configuration.</p>
+              </div>
+              <div class="bento-visual">
+                <div class="pipeline-flow-demo">
+                  <div class="flow-node node-source">SRC</div>
+                  <div class="flow-line"><div class="flow-pulse"></div></div>
+                  <div class="flow-node node-aether">AETHER</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Normal Card 2 -->
+            <div class="bento-card bento-normal" id="bento-1" data-index="1">
+              <div class="bento-icon-wrapper">
+                <img src="assets/cog-8-tooth.svg" alt="AI-Powered Cleansing Icon" class="bento-icon" />
+              </div>
+              <div class="bento-content">
+                <h3 class="bento-card-title">AI-Powered Cleansing</h3>
+                <p class="bento-card-text">Eliminate duplicates, resolve structural anomalies, and enrich incomplete fields in flight using optimized LLMs.</p>
+              </div>
+            </div>
+
+            <!-- Normal Card 3 -->
+            <div class="bento-card bento-normal" id="bento-2" data-index="2">
+              <div class="bento-icon-wrapper">
+                <img src="assets/chart-pie.svg" alt="Predictive Analytics Icon" class="bento-icon" />
+              </div>
+              <div class="bento-content">
+                <h3 class="bento-card-title">Real-time Analytics</h3>
+                <p class="bento-card-text">Generate sub-second vectors and operational metrics directly inside your database as soon as pipelines load.</p>
+              </div>
+            </div>
+
+            <!-- Large Card 4 -->
+            <div class="bento-card bento-large" id="bento-3" data-index="3">
+              <div class="bento-icon-wrapper">
+                <img src="assets/arrow-trending-up.svg" alt="Real-time Syncing Icon" class="bento-icon" />
+              </div>
+              <div class="bento-content">
+                <h3 class="bento-card-title">Multi-Cloud Syncing</h3>
+                <p class="bento-card-text">Propagate clean states to AWS, GCP, Azure, and Snowflake simultaneously. Zero conflicts, zero latency spikes, absolute consistency.</p>
+              </div>
+              <div class="bento-visual">
+                <div class="cloud-network-visual">
+                  <div class="network-center"><img src="assets/cube-16-solid.svg" alt="" width="24" height="24" /></div>
+                  <div class="network-orbit"><div class="orbit-dot"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile View: Touch-optimized Accordion list -->
+          <div class="accordion-wrapper" id="mobile-accordion-list">
+            <!-- Accordion Item 1 -->
+            <div class="accordion-item active" id="accordion-0" data-index="0">
+              <button class="accordion-header" id="accordion-btn-0" aria-expanded="true" aria-controls="accordion-content-0">
+                <span class="accordion-title-container">
+                  <img src="assets/link-solid.svg" alt="" class="accordion-icon" />
+                  Autonomous Ingestion
+                </span>
+                <img src="assets/chevron-down.svg" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-content" id="accordion-content-0" role="region" aria-labelledby="accordion-btn-0">
+                <div class="accordion-inner">
+                  <p>Connect to over 100+ native sources. AetherFlow automatically parses, transforms, and loads your data dynamically with zero manual configuration.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion Item 2 -->
+            <div class="accordion-item" id="accordion-1" data-index="1">
+              <button class="accordion-header" id="accordion-btn-1" aria-expanded="false" aria-controls="accordion-content-1">
+                <span class="accordion-title-container">
+                  <img src="assets/cog-8-tooth.svg" alt="" class="accordion-icon" />
+                  AI-Powered Cleansing
+                </span>
+                <img src="assets/chevron-down.svg" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-content" id="accordion-content-1" role="region" aria-labelledby="accordion-btn-1">
+                <div class="accordion-inner">
+                  <p>Eliminate duplicates, resolve structural anomalies, and enrich incomplete fields in flight using optimized LLMs.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion Item 3 -->
+            <div class="accordion-item" id="accordion-2" data-index="2">
+              <button class="accordion-header" id="accordion-btn-2" aria-expanded="false" aria-controls="accordion-content-2">
+                <span class="accordion-title-container">
+                  <img src="assets/chart-pie.svg" alt="" class="accordion-icon" />
+                  Real-time Analytics
+                </span>
+                <img src="assets/chevron-down.svg" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-content" id="accordion-content-2" role="region" aria-labelledby="accordion-btn-2">
+                <div class="accordion-inner">
+                  <p>Generate sub-second vectors and operational metrics directly inside your database as soon as pipelines load.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accordion Item 4 -->
+            <div class="accordion-item" id="accordion-3" data-index="3">
+              <button class="accordion-header" id="accordion-btn-3" aria-expanded="false" aria-controls="accordion-content-3">
+                <span class="accordion-title-container">
+                  <img src="assets/arrow-trending-up.svg" alt="" class="accordion-icon" />
+                  Multi-Cloud Syncing
+                </span>
+                <img src="assets/chevron-down.svg" alt="" class="accordion-arrow" />
+              </button>
+              <div class="accordion-content" id="accordion-content-3" role="region" aria-labelledby="accordion-btn-3">
+                <div class="accordion-inner">
+                  <p>Propagate clean states to AWS, GCP, Azure, and Snowflake simultaneously. Zero conflicts, zero latency spikes, absolute consistency.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Matrix Pricing Section -->
+      <section class="pricing-section" id="pricing-section">
+        <div class="glow-effect center-glow"></div>
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Matrix-Driven Pricing</h2>
+            <p class="section-subtitle">Real-time isolated currency calculations for global operations.</p>
+          </div>
+
+          <!-- Pricing Controls Wrapper -->
+          <div class="pricing-controls">
+            <div class="control-group">
+              <label for="currency-select" class="control-label">Region Currency</label>
+              <div class="select-wrapper">
+                <select id="currency-select" class="currency-select">
+                  <option value="USD" selected>USD ($) - North America</option>
+                  <option value="EUR">EUR (€) - Europe</option>
+                  <option value="INR">INR (₹) - Asia-Pacific</option>
+                </select>
+                <img src="assets/chevron-down.svg" alt="" class="select-arrow" />
+              </div>
+            </div>
+
+            <div class="control-group">
+              <span class="control-label">Billing Term</span>
+              <div class="toggle-wrapper">
+                <span class="toggle-label" id="label-monthly">Monthly</span>
+                <button type="button" role="switch" aria-checked="false" id="billing-toggle" class="toggle-btn" aria-label="Toggle Billing Cycle">
+                  <span class="toggle-thumb"></span>
+                </button>
+                <span class="toggle-label" id="label-annual">Annual</span>
+                <span class="discount-badge">-20%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pricing Tiers Grid -->
+          <div class="pricing-grid">
+            <!-- Starter Tier -->
+            <div class="pricing-card" id="pricing-card-starter">
+              <div class="card-header">
+                <h3 class="tier-name">Starter</h3>
+                <p class="tier-desc">Ideal for small engineering teams testing automation concepts.</p>
+              </div>
+              <div class="card-price-container">
+                <span class="price-symbol" id="price-sym-starter">$</span>
+                <span class="price-val" id="price-val-starter">19</span>
+                <span class="price-suffix" id="price-suf-starter">/mo</span>
+              </div>
+              <ul class="tier-features" aria-label="Starter Tier Features">
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> 5 active pipelines</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> 100GB monthly bandwidth</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Hourly state synchronization</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Community forums support</li>
+              </ul>
+              <button class="btn btn-secondary btn-full" id="btn-cta-starter">Start Speed Run</button>
+            </div>
+
+            <!-- Pro Tier (Recommended) -->
+            <div class="pricing-card recommended" id="pricing-card-pro">
+              <div class="recommend-badge">Best Value</div>
+              <div class="card-header">
+                <h3 class="tier-name">Professional</h3>
+                <p class="tier-desc">Designed for scaling applications needing fast AI routing.</p>
+              </div>
+              <div class="card-price-container">
+                <span class="price-symbol" id="price-sym-pro">$</span>
+                <span class="price-val" id="price-val-pro">49</span>
+                <span class="price-suffix" id="price-suf-pro">/mo</span>
+              </div>
+              <ul class="tier-features" aria-label="Professional Tier Features">
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Unlimited pipelines</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> 5TB monthly bandwidth</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Sub-second clean transitions</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> 24/7 Priority email support</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Dedicated AI cleaning engine</li>
+              </ul>
+              <button class="btn btn-primary btn-full" id="btn-cta-pro">Scale Instantly</button>
+            </div>
+
+            <!-- Enterprise Tier -->
+            <div class="pricing-card" id="pricing-card-enterprise">
+              <div class="card-header">
+                <h3 class="tier-name">Enterprise</h3>
+                <p class="tier-desc">Tailored parameters for global data automation compliance.</p>
+              </div>
+              <div class="card-price-container">
+                <span class="price-symbol" id="price-sym-enterprise">$</span>
+                <span class="price-val" id="price-val-enterprise">149</span>
+                <span class="price-suffix" id="price-suf-enterprise">/mo</span>
+              </div>
+              <ul class="tier-features" aria-label="Enterprise Tier Features">
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Custom pipelines matrix</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Infinite data bandwidth</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Isolated regional deployments</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> Dedicated solutions engineer</li>
+                <li><img src="assets/link-solid.svg" alt="" class="feature-icon" /> SLA uptime agreement</li>
+              </ul>
+              <button class="btn btn-secondary btn-full" id="btn-cta-enterprise">Contact Enterprise</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials / Social Proof Section -->
+      <section class="testimonials-section" id="testimonials-section">
+        <div class="section-container">
+          <div class="section-header">
+            <h2 class="section-title">Trusted by Engineers</h2>
+            <p class="section-subtitle">AetherFlow powers the data automation behind world-class applications.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"AetherFlow cut our data pipeline latency from minutes to milliseconds. Setting up the currency pricing was incredibly easy and the performance isolation is real."</p>
+              <div class="testimonial-author">
+                <span class="author-name">Alex Cristache</span>
+                <span class="author-title">Principal Cloud Architect, MP025</span>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <p class="testimonial-quote">"The bento-to-accordion layout makes the user experience seamless across all devices. We've seen a 40% uptick in customer conversions since deploy."</p>
+              <div class="testimonial-author">
+                <span class="author-name">Sarah Chen</span>
+                <span class="author-title">Head of Infrastructure, NexaCorp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- App Footer -->
+    <footer class="app-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="logo-link">
+            <img src="assets/cube-16-solid.svg" alt="" class="logo-icon" />
+            <span class="logo-text">AetherFlow</span>
+          </div>
+          <p class="footer-desc">The next-generation autonomous AI data fabrics.</p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-links-col">
+            <h4>Product</h4>
+            <ul>
+              <li><a href="#features-section">Features</a></li>
+              <li><a href="#pricing-section">Pricing</a></li>
+              <li><a href="#">Integrations</a></li>
+            </ul>
+          </div>
+          <div class="footer-links-col">
+            <h4>Security</h4>
+            <ul>
+              <li><a href="#">Compliance</a></li>
+              <li><a href="#">Data Privacy</a></li>
+              <li><a href="#">SLA Status</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AetherFlow Technologies, Inc. All rights reserved. Speed Run Phase 1 Official.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
